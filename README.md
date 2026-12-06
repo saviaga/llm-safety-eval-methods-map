@@ -10,17 +10,27 @@ Lab reports, system cards, and preprints are excluded; lab and preprint work on 
 
 ## Areas
 
-### Alignment red-teaming
+### [Alignment red-teaming](docs/01-alignment-red-teaming.md)
 
-Coming in the first update.
+9 papers. Alignment red-teaming asks whether a model has hidden goals, misaligned behaviors or unsafe tendencies, and whether evaluators can surface them.
 
-### Science of evaluations
+### [Science of evaluations](docs/02-science-of-evaluations.md)
 
-Coming in the first update.
+13 papers. The science of evaluations asks when evaluation results can be trusted: whether a score reflects the construct it claims to measure, whether it depends on metric, format or contamination artifacts, whether judges (human, LLM or agent) are reliable, what auditors' access allows them to conclude, and whether models recognize or game the evaluation itself..
 
-### Misuse risks
+### [Misuse risks](docs/03-misuse-risks.md)
 
-Coming in the first update.
+16 papers. Misuse-risk testing asks how AI systems could be exploited by malicious actors and how well safeguards hold.
+
+## What is in the map
+
+38 peer-reviewed papers, published 2023 to 2026: 9 on alignment red-teaming, 13 on the science of evaluations, and 16 on misuse risks. By publication status:
+
+- Peer-reviewed, main track: 29
+- Peer-reviewed, Datasets & Benchmarks track: 3
+- Peer-reviewed, Findings of ACL: 2
+- Peer-reviewed, archival conference (FAccT/AIES): 2
+- Peer-reviewed, Findings of EMNLP: 2
 
 ## Status legend
 
