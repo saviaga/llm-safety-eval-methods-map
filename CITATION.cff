@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this map, please cite it using the metadata below.
+type: dataset
+title: "A map of peer-reviewed methods for LLM safety evaluation"
+authors:
+  - family-names: Flores-Saviaga
+    given-names: Claudia
+    orcid: "https://orcid.org/0000-0002-1727-0600"
+version: 0.1.0
+date-released: 2026-12-06
+license: CC-BY-4.0
+repository-code: "https://github.com/saviaga/llm-safety-eval-methods-map"
+url: "https://github.com/saviaga/llm-safety-eval-methods-map"
+abstract: >-
+  A map of peer-reviewed methods for alignment red-teaming, the science of
+  evaluations, and misuse-risk testing in large language models. Each paper
+  is listed with its verified venue and track, the question it answers, its
+  method, reusable code or data, and its main finding. Publication status
+  was checked against official proceedings in December 2026.
+keywords:
+  - AI safety
+  - LLM evaluation
+  - red-teaming
+  - misuse risk
+  - LLM-as-a-judge
+  - large language models
