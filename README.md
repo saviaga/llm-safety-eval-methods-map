@@ -16,11 +16,11 @@ Lab reports, system cards, and preprints are excluded; lab and preprint work on 
 
 ### [Science of evaluations](docs/02-science-of-evaluations.md)
 
-13 papers. The science of evaluations asks when evaluation results can be trusted: whether a score reflects the construct it claims to measure, whether it depends on metric, format or contamination artifacts, whether judges (human, LLM or agent) are reliable, what auditors' access allows them to conclude, and whether models recognize or game the evaluation itself..
+14 papers. The science of evaluations asks when evaluation results can be trusted: whether a score reflects the construct it claims to measure, whether it depends on metric, format or contamination artifacts, whether judges (human, LLM or agent) are reliable, what auditors' access allows them to conclude, and whether models recognize or game the evaluation itself..
 
 ### [Misuse risks](docs/03-misuse-risks.md)
 
-16 papers. Misuse-risk testing asks how AI systems could be exploited by malicious actors and how well safeguards hold.
+19 papers. Misuse-risk testing asks how AI systems could be exploited by malicious actors and how well safeguards hold.
 
 ## What is in the map
 
