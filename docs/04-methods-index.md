@@ -61,6 +61,7 @@ The papers from the three area pages, grouped by the evaluation method they use 
 | [Agent-as-a-Judge: Evaluate Agents with Agents](https://proceedings.mlr.press/v267/zhuge25a.html) | Zhuge et al. (2025) | [Science of evals](02-science-of-evaluations.md) | ICML 2025 |
 | [How Reliable is Multilingual LLM-as-a-Judge?](https://aclanthology.org/2025.findings-emnlp.587/) | Fu & Liu (2025) | [Science of evals](02-science-of-evaluations.md) | EMNLP 2025 (Findings) |
 | [CompassJudger-2: A Holistic Approach Towards Generalist Judge Model](https://aclanthology.org/2026.findings-emnlp.1108/) | Zhang et al. (2026) | [Science of evals](02-science-of-evaluations.md) | EMNLP 2026 (Findings) |
+| [Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot](https://arxiv.org/abs/2612.15729) | Qian et al. (2026) | [Science of evals](02-science-of-evaluations.md) | DisA workshop, IEEE BigData 2026 (workshop paper) |
 
 ## Measurement validity and contamination
 
@@ -83,6 +84,8 @@ The papers from the three area pages, grouped by the evaluation method they use 
 | [How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs](https://aclanthology.org/2024.acl-long.773/) | Zeng et al. (2024) | [Misuse](03-misuse-risks.md) | ACL 2024 |
 | [Many-shot Jailbreaking](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea456e232efb72d261715e33ce25f208-Abstract-Conference.html) | Anil et al. (2024) | [Misuse](03-misuse-risks.md) | NeurIPS 2024 |
 | [Red-Teaming for Generative AI: Silver Bullet or Security Theater?](https://doi.org/10.1609/aies.v7i1.31647) | Feffer et al. (2024) | [Misuse](03-misuse-risks.md) | AIES 2024 |
+| [Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs](https://arxiv.org/abs/2612.11046) | Guo et al. (2026) | [Misuse](03-misuse-risks.md) | arXiv (preprint) |
+| [Unguided Automatic Jailbreaking](https://arxiv.org/abs/2612.11264) | Groß et al. (2026) | [Misuse](03-misuse-risks.md) | arXiv (preprint) |
 
 ## Prompt injection and adaptive attacks
 
@@ -98,6 +101,7 @@ The papers from the three area pages, grouped by the evaluation method they use 
 | [DynaGuard: A Dynamic Guardian Model With User-Defined Policies](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8d2aad53fa148791ffd004a7c9cce5ad-Abstract-Conference.html) | Hoover et al. (2026) | [Misuse](03-misuse-risks.md) | ICLR 2026 |
 | [MrGuard: A Multilingual Reasoning Guardrail for Universal LLM Safety](https://aclanthology.org/2025.emnlp-main.1392/) | Yang et al. (2025) | [Misuse](03-misuse-risks.md) | EMNLP 2025 |
 | [Gandalf the Red: Adaptive Security for LLMs](https://proceedings.mlr.press/v267/pfister25a.html) | Pfister et al. (2025) | [Misuse](03-misuse-risks.md) | ICML 2025 |
+| [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](https://arxiv.org/abs/2612.18672) | Wang et al. (2026) | [Misuse](03-misuse-risks.md) | arXiv (preprint) |
 
 ## Over-refusal
 

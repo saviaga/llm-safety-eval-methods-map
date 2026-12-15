@@ -38,6 +38,8 @@ Full author lists, grouped by area. Each entry ends with its publication-status 
 
 - Panfilov, A., Kortukov, E., Nikolić, K., Bethge, M., Lapuschkin, S., Samek, W., Prabhu, A., Andriushchenko, M., & Geiping, J. (2026). Strategic dishonesty can undermine AI safety evaluations of frontier LLMs. In *The Fourteenth International Conference on Learning Representations (ICLR 2026)*. https://proceedings.iclr.cc/paper_files/paper/2026/hash/51510f7458011efb04791417c67798f1-Abstract-Conference.html [Peer-reviewed, main track (Poster), ICLR 2026]
 
+- Qian, G., Sung, J., Jing, Z., & Bao, R. (2026). *Auditing evidence use in LLM judges: An evidence-contract pilot* (arXiv:2612.15729). arXiv. https://arxiv.org/abs/2612.15729 [Workshop paper (DisA workshop, IEEE BigData 2026)]
+
 - Ren, R., Basart, S., Khoja, A., Pan, A., Gatti, A., Phan, L., Yin, X., Mazeika, M., Mukobi, G., Kim, R. H., Fitz, S., & Hendrycks, D. (2024). Safetywashing: Do AI safety benchmarks actually measure safety progress? In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 68559–68594). https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ebcdd0de471c027e67a11959c666d74-Abstract-Datasets_and_Benchmarks_Track.html [Peer-reviewed, Datasets & Benchmarks track (Poster), NeurIPS 2024]
 
 - Schaeffer, R., Miranda, B., & Koyejo, S. (2023). Are emergent abilities of large language models a mirage? In *Advances in Neural Information Processing Systems* (Vol. 36, pp. 55565–55581). https://proceedings.neurips.cc/paper_files/paper/2023/hash/adc98a266f45005c403b8311ca7e8bd7-Abstract-Conference.html [Peer-reviewed, main track (Oral), NeurIPS 2023]
@@ -64,11 +66,17 @@ Full author lists, grouped by area. Each entry ends with its publication-status 
 
 - Feffer, M., Sinha, A., Deng, W. H., Lipton, Z. C., & Heidari, H. (2024). Red-teaming for generative AI: Silver bullet or security theater? *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society*, *7*(1), 421–437. https://doi.org/10.1609/aies.v7i1.31647 [Peer-reviewed, archival conference (FAccT/AIES), AIES 2024]
 
+- Groß, A., Lunghi, D., Samhi, J., Klein, J., & Bissyandé, T. F. (2026). *Unguided automatic jailbreaking* (arXiv:2612.11264). arXiv. https://arxiv.org/abs/2612.11264 [Preprint (arXiv; no peer-reviewed version found)]
+
+- Guo, S., He, S., Li, S., Yan, L., Yang, L., Zhan, Q., Zhao, L., & Liu, Z. (2026). *Scaling long-horizon cyber red-teaming capabilities for frontier LLMs* (arXiv:2612.11046). arXiv. https://arxiv.org/abs/2612.11046 [Preprint (arXiv; no peer-reviewed version found)]
+
 - Hoover, M., Baherwani, V., Jain, N., Saifullah, K., Vincent, J. J., Jain, C., Rad, M., Bruss, C., Panda, A., & Goldstein, T. (2026). DynaGuard: A dynamic guardian model with user-defined policies. In *The Fourteenth International Conference on Learning Representations (ICLR 2026)*. https://proceedings.iclr.cc/paper_files/paper/2026/hash/8d2aad53fa148791ffd004a7c9cce5ad-Abstract-Conference.html [Peer-reviewed, main track (Poster), ICLR 2026]
 
 - Pfister, N., Volhejn, V., Knott, M., Arias, S., Bazinska, J., Bichurin, M., Commike, A. Y., Darling, J., Dienes, P., Fiedler, M., Haber, D., Kraft, M., Lancini, M., Mathys, M., Pascual-Ortiz, D., Podolak, J., Romero-López, A., Shiarlis, K., Signer, A., Terek, Z., Theocharis, A., Timbrell, D., Trautwein, S., Watts, S., Wu, Y.-H., & Rojas-Carulla, M. (2025). Gandalf the Red: Adaptive security for LLMs. In *Proceedings of the 42nd International Conference on Machine Learning* (Proceedings of Machine Learning Research, Vol. 267, pp. 49150–49194). PMLR. https://proceedings.mlr.press/v267/pfister25a.html [Peer-reviewed, main track (Poster), ICML 2025]
 
 - Qi, X., Zeng, Y., Xie, T., Chen, P.-Y., Jia, R., Mittal, P., & Henderson, P. (2024). Fine-tuning aligned language models compromises safety, even when users do not intend to! In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://proceedings.iclr.cc/paper_files/paper/2024/hash/83b7da3ed13f06c13ce82235c8eedf35-Abstract-Conference.html [Peer-reviewed, main track (Oral), ICLR 2024]
+
+- Wang, M., Li, Y., He, F., Liu, F., Wang, J., Suzuki, A., Yang, X., Zhang, J. J., & Yin, L. (2026). *Refusal beyond training depth: Representation-behavior dissociation in looped language models* (arXiv:2612.18672). arXiv. https://arxiv.org/abs/2612.18672 [Preprint (arXiv; no peer-reviewed version found)]
 
 - Wang, W., Tu, Z., Chen, C., Yuan, Y., Huang, J.-t., Jiao, W., & Lyu, M. (2024). All languages matter: On the multilingual safety of LLMs. In *Findings of the Association for Computational Linguistics: ACL 2024* (pp. 5865–5877). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-acl.349 [Peer-reviewed, Findings of ACL, ACL 2024 (Findings)]
 
