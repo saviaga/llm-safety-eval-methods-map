@@ -49,6 +49,7 @@ Every entry carries one publication-status label, checked against the official p
 4. [Methods index](docs/04-methods-index.md): the same papers grouped by evaluation method.
 5. [Methodology](docs/05-methodology.md): inclusion rule, how status was verified, and the verification date.
 6. [References](docs/06-references.md): APA 7 with full author lists, grouped by area. BibTeX is in [`references.bib`](references.bib).
+7. [Topic notes](docs/paper-notes/README.md): synthesis notes on evaluation harnesses, statistical practice, automated auditing, LLM judges, multilingual safety, sociotechnical scope, and rare-harm measurement. These are not map entries and do not change the paper counts above.
 
 ## How to use this map
 
